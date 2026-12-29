@@ -2,7 +2,7 @@ import requests
 from django.conf import settings
 
 
-TELEGRAM_API = "https://api.telegram.org/bot{9294452783:AAG8SAfM7_F3g-qqGd7mDnjvp2D878SNFmM}/{method}"
+TELEGRAM_API = "https://api.telegram.org/bot{BOT_TOKEN}/{method}"
 MAX_MESSAGE_LENGTH = 4000
 
 
